@@ -2,6 +2,6 @@
 
 Актуальная версии: 
 
-для Liniux x86_64: https://github.com/siv237/HPG/raw/master/hpg 
-для Windows: https://github.com/siv237/HPG/raw/master/hpg.exe
-Архив с примерами: https://github.com/siv237/HPG/raw/master/hpg.zip
+* для Liniux x86_64: https://github.com/siv237/HPG/raw/master/hpg 
+* для Windows: https://github.com/siv237/HPG/raw/master/hpg.exe
+* Архив с примерами: https://github.com/siv237/HPG/raw/master/hpg.zip
