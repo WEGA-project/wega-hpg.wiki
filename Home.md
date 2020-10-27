@@ -9,7 +9,7 @@
 
 Задать вопросы можно как в общем по гидропонике так и конкретно по калькулятору можно в телеграм канале [@ponics_ru](https://t.me/ponics_ru) и на форуме http://forum.ponics.ru, но делать это нужно только после вдумчивого прочтения вводной информации [в FAQ для новичков в вопросах и ответах!](https://telegra.ph/FAQ-gidroponika-dlya-chajnikov-09-30)
 
-[Видеообзор калькулятора:] (https://www.youtube.com/playlist?list=PLJN9AaOnxbwHULWPNJvjbBX3Eb6zUkphw)
+[Видеообзор калькулятора:](https://www.youtube.com/playlist?list=PLJN9AaOnxbwHULWPNJvjbBX3Eb6zUkphw)
 
 **Актуальная версии:**
 * для Liniux x86_64: https://github.com/siv237/HPG/raw/master/hpg
