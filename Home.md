@@ -159,7 +159,7 @@
 Здесь на графическом примере можно посмотреть что блокируется и какими элементами
 
 <div align="center">
-<a href="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"><img src="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg" width="300"></a>
+<a href="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"><img src="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"></a>
 </div>
 
 Растения потребляют соли из раствора неравномерно. Например, одни элементы могут быть потреблены больше, другие меньше. Воду растение может впитывать из раствора не забирая соли, а соли в основном только с раствором.
