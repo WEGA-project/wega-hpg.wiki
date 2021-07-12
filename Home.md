@@ -156,7 +156,7 @@
 
 <a name="theory"></a>
 ## Теория
-Здесь на графическом примере можно посмотреть что блокируется и какими элементами
+Здесь на картинке можно видеть, что блокируется и какими элементами.
 
 <div align="center">
 <a href="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"><img src="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"></a>
