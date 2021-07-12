@@ -159,8 +159,10 @@
 Здесь на картинке можно видеть, что блокируется и какими элементами.
 
 <div align="center">
-<a href="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"><img src="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"></a>
+<a href="https://aptus-holland.com/nutrient-interactions/"><img src="https://github.com/WEGA-project/HPG/blob/master/images/antagonism.jpeg"></a>
 </div>
+
+[Источник](https://aptus-holland.com/nutrient-interactions/)
 
 Растения потребляют соли из раствора неравномерно. Например, одни элементы могут быть потреблены больше, другие меньше. Воду растение может впитывать из раствора не забирая соли, а соли в основном только с раствором.
 
