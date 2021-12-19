@@ -1,5 +1,5 @@
 # Калькулятор HPG
-[СКАЧАТЬ](https://github.com/WEGA-project/HPG#versions)
+[**СКАЧАТЬ**](https://github.com/WEGA-project/WEGA-HPG/archive/refs/heads/master.zip)
 
 Содержание
 =================
