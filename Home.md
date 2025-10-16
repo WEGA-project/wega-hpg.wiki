@@ -47,9 +47,19 @@
 
 Видеообзор калькулятора: [HPG калькулятор как это работает](https://www.youtube.com/playlist?list=PLJN9AaOnxbwHULWPNJvjbBX3Eb6zUkphw)
 
-**Актуальная версии:**
-* для Liniux x86_64: [HPG Linux](https://github.com/siv237/HPG/raw/master/hpg)
-* для Windows: [HPG Windows](https://github.com/siv237/HPG/raw/master/hpg.exe)
+## 📥 Актуальные версии
+
+**Десктопные версии:**
+* 🐧 [Linux x86_64](https://github.com/WEGA-project/WEGA-HPG/raw/master/hpg)
+* 🪟 [Windows](https://github.com/WEGA-project/WEGA-HPG/raw/master/hpg.exe)
+
+**Веб-версия:**
+* 🌐 [Веб-калькулятор (HTML5)](https://wega-project.github.io/wega-hpg/hpg.html) — работает в браузере без установки
+
+**Дополнительно:**
+* 📥 [Скачать весь репозиторий](https://github.com/WEGA-project/WEGA-HPG/archive/refs/heads/master.zip)
+* 📋 [Примеры профилей питания](https://github.com/WEGA-project/wega-hpg/blob/master/examples.zip)
+* 📚 [Библиотека профилей (портал)](https://wega-project.github.io/wega-hpg/portal/)
 
 <a name="goals"></a>
 ## Цели
@@ -76,6 +86,7 @@
 * Быстрый обмен профилями через строку обмена
 * Обмен файлами. Файл содержит в себе как текущий профиль и составы компонентов так и историю подбора профиля
 * Возможность подгружать профиль или удобрения в свой расчет из чужих файлов при обмене файлами
+* **Облачный портал для обмена профилями** - [Библиотека профилей](https://wega-project.github.io/wega-hpg/portal/) позволяет публиковать свои профили, просматривать профили других пользователей, оценивать их, комментировать и скачивать напрямую в калькулятор. Доступна авторизация через Google и Telegram для управления своими профилями
 
 <a name="practice"></a>
 ## Практика
